@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="startColor">#0B141C</color>
+    <color name="endColor">#091113</color>
+
+    <color name="accent">#79D1C4</color>
+    <color name="accent_deep">#55B5A7</color>
+    <color name="accent_soft">#193A3B</color>
+
+    <color name="text_primary">#EFF6F3</color>
+    <color name="text_secondary">#A7B6B1</color>
+
+    <color name="surface_card">#112127</color>
+    <color name="surface_card_alt">#162A31</color>
+    <color name="surface_input">#172C33</color>
+    <color name="card_stroke">#274049</color>
+
+    <color name="background_base">#081013</color>
+    <color name="orb_primary">#245A57</color>
+    <color name="orb_secondary">#5E4523</color>
+    <color name="orb_tertiary">#22395B</color>
+    <color name="white">#FFFFFF</color>
+</resources>
